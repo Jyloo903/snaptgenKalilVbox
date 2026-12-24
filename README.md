@@ -59,5 +59,5 @@ Mengubah file engagement setelah di-ack akan membatalkan hash -> wajib ack ulang
 
 ## Mode
 
-- **manual** â€” setiap command wajib di-approve operator (tombol Run/Tolak).
-- **otonom** â€” command in-scope jalan sendiri; di luar scope tetap ditolak.
+- **manual** ” setiap command wajib di-approve operator (tombol Run/Tolak).
+- **otonom** ” command in-scope jalan sendiri; di luar scope tetap ditolak.
